@@ -17,5 +17,5 @@ WORKDIR ${APP_DIR}
 
 COPY --from=build ${APP_DIR}/target/*.jar ${APP_DIR}/shelter.jar
 
-EXPOSE 8080
+EXPOSE 8081
 ENTRYPOINT ["java", "-jar", "shelter.jar"]
